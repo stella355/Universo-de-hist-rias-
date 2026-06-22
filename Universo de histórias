@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livraria Stella Gonçalves</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#fff5f8;
+color:#333;
+}
+
+header{
+background:#ffb6c1;
+padding:40px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+section{
+padding:30px;
+max-width:900px;
+margin:auto;
+}
+
+.livro{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.botao{
+display:inline-block;
+background:#ff69b4;
+color:white;
+padding:12px 20px;
+text-decoration:none;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#ffe4ec;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>📚 Stella Gonçalves</h1>
+<p>Histórias escritas com amor e emoção.</p>
+</header>
+
+<section>
+<h2>Sobre Mim</h2>
+
+<p>
+Olá! Sou Stella Gonçalves, escritora apaixonada por criar histórias
+cheias de sentimentos, romance e momentos inesquecíveis.
+</p>
+
+<h2>Meus Livros</h2>
+
+<div class="livro">
+<h3>O Encontro de Almas Passadas</h3>
+<p>
+Uma emocionante história de amor, destino e reencontros.
+</p>
+
+<p><strong>Preço:</strong> R$ 15,00</p>
+
+<a class="botao" href="#">Comprar</a>
+</div>
+
+<div class="livro">
+<h3>Florescer</h3>
+<p>
+Um guia inspirador para crescimento pessoal e autoconhecimento.
+</p>
+
+<p><strong>Preço:</strong> R$ 15,00</p>
+
+<a class="botao" href="#">Comprar</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Stella Gonçalves</p>
+</footer>
+
+</body>
+</html>
